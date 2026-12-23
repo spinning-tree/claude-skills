@@ -19,10 +19,11 @@ Skill para Claude Code que busca ofertas de empleo, las compara con tu CV y llev
 ## Instalación
 
 ```bash
-git clone https://github.com/spinning-tree/buscador-empleo.git ~/.claude/skills/buscador-empleo
+git clone https://github.com/spinning-tree/claude-skills.git
+mkdir -p ~/.claude/skills && cp -R claude-skills/buscador-empleo ~/.claude/skills/
 ```
 
-Abre una sesión nueva y escribe `/buscador-empleo`.
+> Abre una sesión nueva de Claude Code y escribe `/buscador-empleo`.
 
 ## Tus datos
 
